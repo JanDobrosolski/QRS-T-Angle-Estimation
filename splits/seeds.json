@@ -1,0 +1,17 @@
+{
+  "ludb_split_seed": 0,
+  "ludb_split": "random shuffle of the 200 records, 140 train / 30 val / 30 test (random.Random(0))",
+  "ptbxl_split": "recommended strat_fold: 1-8 train, 9 validation, 10 test (no seed)",
+  "unet_seed": 0,
+  "cnn_bilstm_seeds": [
+    0,
+    1,
+    2
+  ],
+  "cnn_bilstm_primary_seed": 0,
+  "deepsup_unet_seeds": [
+    0,
+    1,
+    2
+  ]
+}

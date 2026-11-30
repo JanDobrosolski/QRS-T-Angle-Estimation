@@ -1,0 +1,31 @@
+{
+  "ptbxl": {
+    "test": {
+      "records": 2198,
+      "patients": 1904
+    },
+    "train": {
+      "records": 17418,
+      "patients": 15023
+    },
+    "val": {
+      "records": 2183,
+      "patients": 1942
+    }
+  },
+  "ludb": {
+    "test": {
+      "records": 30,
+      "patients": 30
+    },
+    "train": {
+      "records": 140,
+      "patients": 140
+    },
+    "val": {
+      "records": 30,
+      "patients": 30
+    }
+  },
+  "split_seed": 0
+}
